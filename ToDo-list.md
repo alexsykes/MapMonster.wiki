@@ -9,3 +9,6 @@
 * Show layer markers on map
 * Add new Marker
 * Add new Layer
+
+### UI updating
+* Implement LiveData for markers
