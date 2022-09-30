@@ -8,10 +8,8 @@
 * Enable location following
 
 ### LayerListActivity
-* Display map
-* Show layer markers on map
 * Add new Marker
-* Add new Layer
+* Add new Layer - in progress
 
 ### UI updating
 * Implement LiveData for markers
