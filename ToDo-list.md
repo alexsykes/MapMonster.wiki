@@ -8,8 +8,12 @@
 * Enable location following
 
 ### LayerListActivity
+* Add new Marker - see below
+* Add new Layer - done
+
+### MarkerListActivity
 * Add new Marker
-* Add new Layer - in progress
+* Edit Marker
 
 ### UI updating
 * Implement LiveData for markers
