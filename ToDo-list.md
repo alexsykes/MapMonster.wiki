@@ -10,6 +10,7 @@
 ### LayerListActivity
 * Add new Marker - see below
 * Add new Layer - done
+* Show markers onStart
 
 ### MarkerListActivity
 * Add new Marker
