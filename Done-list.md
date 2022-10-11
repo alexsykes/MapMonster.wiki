@@ -13,3 +13,7 @@
 ### MarkerListActivity
 * Add new Marker - done
 * Edit Marker - done
+
+### SettingsActivity
+* Marker CSV export - done
+* Marker CSV import - done
