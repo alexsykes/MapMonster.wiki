@@ -17,3 +17,5 @@
 ### SettingsActivity
 * Marker CSV export - done
 * Marker CSV import - done
+* Marker KML export - done
+* Marker GPX export - done
